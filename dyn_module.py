@@ -1,5 +1,6 @@
 #!/bin/python
 import importlib
+import menu
 print("""Test import module for dynamic import other module
             You can check CONST in check module, save module, and push anykey for to see new value))
         """)

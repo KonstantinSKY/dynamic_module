@@ -8,7 +8,6 @@ import multi_import as mu
 print("""Test import module for dynamic import other module
             You can check CONST in check module, save module, and push anykey for to see new value))
         """)
-#TODO CREATE timer!!!
 
 if __name__ == '__main__':
     driver = webdriver.Chrome()  # Optional argument, if not specified will search path.
