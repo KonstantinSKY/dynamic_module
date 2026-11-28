@@ -1,0 +1,14 @@
+
+dynamic menu
+dynamic webdirver
+update rnd_sleep
+	add count seconds
+	each second
+
+:q
+async IO
+
+or
+
+threads
+
